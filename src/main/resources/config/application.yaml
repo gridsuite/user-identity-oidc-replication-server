@@ -1,6 +1,9 @@
 spring:
   application:
     name: user-identity-oidc-replication
+  http:
+    converters:
+      preferred-json-mapper: jackson2
 
 powsybl-ws:
   database:
